@@ -1,4 +1,6 @@
-
+import seaborn as sns
+import matplotlib.pyplot as plt
+import numpy as np
 
 # "Wrap" the column variable into the rows for many levels
 sns.relplot(
