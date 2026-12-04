@@ -1,4 +1,5 @@
-
+import matplotlib.pyplot as plt
+import seaborn as sns
 
 # Further customizing a faceted plot
 g = sns.catplot(
