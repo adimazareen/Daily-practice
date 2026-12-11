@@ -1,3 +1,5 @@
+from bokeh.plotting import figure, show
+
 # set up the plot
 plot = figure(
     height=300,
