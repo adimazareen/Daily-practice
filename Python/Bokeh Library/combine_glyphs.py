@@ -1,3 +1,5 @@
+from bokeh.plotting import figure, show
+
 plot = figure(height=300, width=300)
 x = [1, 2, 3, 4, 5]
 y = [6, 7, 2, 1, 5]
