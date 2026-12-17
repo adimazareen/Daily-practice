@@ -1,3 +1,20 @@
+# Setup: libraries, the seed for this lab, and the colours used in the plots.
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle
+from scipy import stats
+from ipywidgets import interact, IntSlider, Dropdown
+
+SEED = 23
+
+NAVY, PURPLE, ORANGE, PALE, RED = "#003366", "#662d91", "#ff9900", "#cfe2f3", "#b03a2e"
+plt.rcParams["figure.figsize"] = (10, 4.5)
+plt.rcParams["axes.grid"] = True
+plt.rcParams["grid.alpha"] = 0.3
+
+print("Setup complete. Seed =", SEED)
+
 rng = np.random.default_rng(SEED)
 gpa = population["GPA"].to_numpy()
 n = 100                                          # students in each sample
